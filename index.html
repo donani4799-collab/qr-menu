@@ -1,96 +1,287 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
   <meta name="theme-color" content="#203d32">
   <meta name="description" content="Explore The Olive Café menu and build your order.">
+
   <title>The Olive Café — Menu</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body>
-  <div class="announcement"><span class="status-dot"></span> Freshly prepared. Made for you.</div>
+
+  <!-- Announcement -->
+  <div class="announcement">
+    <span class="status-dot"></span>
+    Freshly prepared. Made for you.
+  </div>
+
+  <!-- Header -->
   <header class="site-header">
+
     <a class="brand" href="./" aria-label="The Olive Café home">
       <span class="brand-mark">O</span>
-      <span class="brand-copy"><strong id="restaurant-name">The Olive Café</strong><small>GOOD FOOD · GOOD MOOD</small></span>
+
+      <span class="brand-copy">
+        <strong id="restaurant-name">The Olive Café</strong>
+        <small>GOOD FOOD · GOOD MOOD</small>
+      </span>
     </a>
+
     <div class="header-right">
+
       <span class="table-pill" id="table-label" hidden></span>
-      <button class="icon-button cart-header" id="cart-open" aria-label="Open cart">
-        <span class="bag-icon">▱</span><span class="cart-count" id="cart-count">0</span>
+
+      <button
+        class="icon-button cart-header"
+        id="cart-open"
+        type="button"
+        aria-label="Open cart"
+      >
+        <span class="bag-icon">▱</span>
+        <span class="cart-count" id="cart-count">0</span>
       </button>
+
     </div>
   </header>
 
   <main>
+
+    <!-- Hero -->
     <section class="hero">
+
       <div class="hero-copy">
         <p class="eyebrow">WELCOME TO THE OLIVE CAFÉ</p>
-        <h1>A little joy<br><em>in every bite.</em></h1>
-        <p class="hero-description">Thoughtfully made favourites, fresh from our kitchen to your table.</p>
-        <a class="hero-link" href="#menu">EXPLORE THE MENU <span>↓</span></a>
+
+        <h1>
+          A little joy<br>
+          <em>in every bite.</em>
+        </h1>
+
+        <p class="hero-description">
+          Thoughtfully made favourites, fresh from our kitchen to your table.
+        </p>
+
+        <a class="hero-link" href="#menu">
+          EXPLORE THE MENU <span>↓</span>
+        </a>
       </div>
-      <div class="hero-art" role="img" aria-label="Coffee and freshly baked café treats">
+
+      <div
+        class="hero-art"
+        role="img"
+        aria-label="Coffee and freshly baked café treats"
+      >
         <div class="hero-image"></div>
-        <div class="hero-stamp"><span>MADE WITH</span><strong>♥</strong><span>CARE</span></div>
-      </div>
-    </section>
 
-    <section class="menu-section" id="menu">
-      <div class="section-heading">
-        <div><p class="eyebrow">MADE FRESH, SERVED WITH LOVE</p><h2>Explore our menu</h2></div>
-        <span class="menu-note">A good choice, every time.</span>
-      </div>
-
-      <div class="menu-tools">
-        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search dishes..." autocomplete="off"><kbd>⌘ K</kbd></label>
-        <div class="diet-filters" role="group" aria-label="Dietary filter">
-          <button class="diet-chip active" data-diet="all">All</button>
-          <button class="diet-chip" data-diet="veg">Veg</button>
-          <button class="diet-chip" data-diet="non-veg">Non-veg</button>
+        <div class="hero-stamp">
+          <span>MADE WITH</span>
+          <strong>♥</strong>
+          <span>CARE</span>
         </div>
       </div>
 
-      <nav class="category-nav" id="category-nav" aria-label="Menu categories">
-        <button class="category-chip active" data-category="all">All items</button>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu-section" id="menu">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MADE FRESH, SERVED WITH LOVE</p>
+          <h2>Explore our menu</h2>
+        </div>
+
+        <span class="menu-note">A good choice, every time.</span>
+      </div>
+
+      <!-- Search and filters -->
+      <div class="menu-tools">
+
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search dishes..."
+            autocomplete="off"
+          >
+
+          <kbd>⌘ K</kbd>
+        </label>
+
+        <div class="diet-filters" role="group" aria-label="Dietary filter">
+          <button class="diet-chip active" data-diet="all" type="button">
+            All
+          </button>
+
+          <button class="diet-chip" data-diet="veg" type="button">
+            Veg
+          </button>
+
+          <button class="diet-chip" data-diet="non-veg" type="button">
+            Non-veg
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Categories -->
+      <nav
+        class="category-nav"
+        id="category-nav"
+        aria-label="Menu categories"
+      >
+        <button
+          class="category-chip active"
+          data-category="all"
+          type="button"
+        >
+          All items
+        </button>
       </nav>
 
-      <div class="result-line"><span id="result-count">Loading menu…</span><span class="live-label"><i></i> LIVE MENU</span></div>
-      <div id="menu-grid" class="menu-grid" aria-live="polite">
-        <div class="loading-card"><span class="loader"></span><p>Preparing the menu…</p></div>
+      <!-- Menu results -->
+      <div class="result-line">
+        <span id="result-count">Loading menu…</span>
+
+        <span class="live-label">
+          <i></i> LIVE MENU
+        </span>
       </div>
+
+      <div
+        id="menu-grid"
+        class="menu-grid"
+        aria-live="polite"
+      >
+        <div class="loading-card">
+          <span class="loader"></span>
+          <p>Preparing the menu…</p>
+        </div>
+      </div>
+
       <div id="menu-message" class="menu-message" hidden></div>
+
     </section>
 
+    <!-- Footer message -->
     <section class="footer-note">
       <span class="footer-ornament">✳</span>
-      <p>Good food tastes even better<br><em>when shared.</em></p>
+
+      <p>
+        Good food tastes even better<br>
+        <em>when shared.</em>
+      </p>
+
       <small>THANK YOU FOR DINING WITH US</small>
     </section>
+
   </main>
 
-  <footer class="site-footer"><span id="footer-restaurant">THE OLIVE CAFÉ</span><span>MADE WITH CARE</span></footer>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span id="footer-restaurant">THE OLIVE CAFÉ</span>
+    <span>MADE WITH CARE</span>
+  </footer>
 
-  <div class="cart-backdrop" id="cart-backdrop"></div>
-  <aside class="cart-drawer" id="cart-drawer" aria-label="Your cart" aria-hidden="true">
-    <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart</h2></div><button class="close-button" id="cart-close" aria-label="Close cart">×</button></div>
-    <div class="cart-context" id="cart-context">Review your items before placing your order.</div>
-    <div class="cart-items" id="cart-items"><div class="cart-empty"><span>▱</span><h3>Your cart is waiting</h3><p>Add something delicious from the menu.</p></div></div>
-    <div class="cart-bottom">
-      <div class="subtotal-row"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
-      <p class="payment-note">Payment is handled at the restaurant. No online payment.</p>
-      <button class="checkout-button" id="checkout-button" disabled>Continue to order <span>→</span></button>
-      <small class="checkout-hint">Online ordering will be enabled after the secure order backend is ready.</small>
+  <!-- Cart backdrop -->
+  <div
+    class="cart-backdrop"
+    id="cart-backdrop"
+  ></div>
+
+  <!-- Cart drawer -->
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    aria-label="Your cart"
+    aria-hidden="true"
+  >
+
+    <div class="drawer-header">
+
+      <div>
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Your cart</h2>
+      </div>
+
+      <button
+        class="close-button"
+        id="cart-close"
+        type="button"
+        aria-label="Close cart"
+      >
+        ×
+      </button>
+
     </div>
+
+    <div class="cart-context" id="cart-context">
+      Review your items before placing your order.
+    </div>
+
+    <div class="cart-items" id="cart-items">
+
+      <div class="cart-empty">
+        <span>▱</span>
+        <h3>Your cart is waiting</h3>
+        <p>Add something delicious from the menu.</p>
+      </div>
+
+    </div>
+
+    <!-- Cart total and checkout -->
+    <div class="cart-bottom">
+
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">₹0</strong>
+      </div>
+
+      <button
+        class="checkout-button"
+        id="checkout-button"
+        type="button"
+        disabled
+      >
+        Place order <span>→</span>
+      </button>
+
+      <small class="checkout-hint">
+        Order submission is not connected yet. Your cart stays saved.
+      </small>
+
+    </div>
+
   </aside>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <!-- Toast notifications -->
+  <div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+  <!-- JavaScript -->
   <script src="assets/js/api.js"></script>
   <script src="assets/js/cart.js"></script>
   <script src="assets/js/core.js"></script>
+
 </body>
 </html>
