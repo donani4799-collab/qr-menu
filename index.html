@@ -4,7 +4,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-
   <meta name="theme-color" content="#203d32">
   <meta name="description" content="Explore The Olive Café menu and build your order.">
 
@@ -13,10 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -31,10 +27,8 @@
 
   <!-- Header -->
   <header class="site-header">
-
     <a class="brand" href="./" aria-label="The Olive Café home">
       <span class="brand-mark">O</span>
-
       <span class="brand-copy">
         <strong id="restaurant-name">The Olive Café</strong>
         <small>GOOD FOOD · GOOD MOOD</small>
@@ -42,7 +36,6 @@
     </a>
 
     <div class="header-right">
-
       <span class="table-pill" id="table-label" hidden></span>
 
       <button
@@ -54,7 +47,6 @@
         <span class="bag-icon">▱</span>
         <span class="cart-count" id="cart-count">0</span>
       </button>
-
     </div>
   </header>
 
@@ -62,7 +54,6 @@
 
     <!-- Hero -->
     <section class="hero">
-
       <div class="hero-copy">
         <p class="eyebrow">WELCOME TO THE OLIVE CAFÉ</p>
 
@@ -93,7 +84,6 @@
           <span>CARE</span>
         </div>
       </div>
-
     </section>
 
     <!-- Menu -->
@@ -108,7 +98,7 @@
         <span class="menu-note">A good choice, every time.</span>
       </div>
 
-      <!-- Search and filters -->
+      <!-- Search and dietary filters -->
       <div class="menu-tools">
 
         <label class="search-box">
@@ -124,7 +114,11 @@
           <kbd>⌘ K</kbd>
         </label>
 
-        <div class="diet-filters" role="group" aria-label="Dietary filter">
+        <div
+          class="diet-filters"
+          role="group"
+          aria-label="Dietary filter"
+        >
           <button class="diet-chip active" data-diet="all" type="button">
             All
           </button>
@@ -179,7 +173,7 @@
 
     </section>
 
-    <!-- Footer message -->
+    <!-- Footer note -->
     <section class="footer-note">
       <span class="footer-ornament">✳</span>
 
@@ -200,10 +194,7 @@
   </footer>
 
   <!-- Cart backdrop -->
-  <div
-    class="cart-backdrop"
-    id="cart-backdrop"
-  ></div>
+  <div class="cart-backdrop" id="cart-backdrop"></div>
 
   <!-- Cart drawer -->
   <aside
@@ -214,7 +205,6 @@
   >
 
     <div class="drawer-header">
-
       <div>
         <p class="eyebrow">YOUR SELECTION</p>
         <h2>Your cart</h2>
@@ -228,7 +218,6 @@
       >
         ×
       </button>
-
     </div>
 
     <div class="cart-context" id="cart-context">
@@ -236,16 +225,14 @@
     </div>
 
     <div class="cart-items" id="cart-items">
-
       <div class="cart-empty">
         <span>▱</span>
         <h3>Your cart is waiting</h3>
         <p>Add something delicious from the menu.</p>
       </div>
-
     </div>
 
-    <!-- Cart total and checkout -->
+    <!-- Cart summary -->
     <div class="cart-bottom">
 
       <div class="subtotal-row">
@@ -270,7 +257,7 @@
 
   </aside>
 
-  <!-- Toast notifications -->
+  <!-- Toast notification -->
   <div
     class="toast"
     id="toast"
