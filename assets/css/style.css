@@ -1,4 +1,4 @@
- :root{
+:root{
   --green:#203d32;--green-2:#315848;--cream:#f7f5ef;--paper:#fffefa;--ink:#202820;
   --muted:#7d847b;--line:#e9e7df;--gold:#c59b5c;--danger:#a74436;--shadow:0 18px 50px rgba(25,45,35,.12);
 }
@@ -27,14 +27,14 @@ main{max-width:1240px;margin:auto;padding:0 5vw}.hero{min-height:440px;display:g
 @media(max-width:360px){.menu-grid{grid-template-columns:1fr}.food-image-wrap{height:185px}.food-description{min-height:0}}
 
 
-/* =========================================================
-   OLIVE CAFE — REPAIRED RESPONSIVE MENU + CART DRAWER
-   Complete overrides: compact mobile rows, stable desktop grid,
-   and a fixed off-canvas cart that never enters page flow.
-   ========================================================= */
+
+/* ===== FINAL RESPONSIVE LAYOUT + CART DRAWER FIX ===== */
 
 html, body {
   width: 100%;
   min-height: 100%;
   overflow-x: hidden;
 }
+
+main {
+  width: 100%;
