@@ -38,3 +38,48 @@ body {
 .announcement,
 .hero,
 .footer-note,
+/* CART DRAWER POSITION REPAIR */
+
+.cart-backdrop {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 1000 !important;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.cart-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.cart-drawer {
+  position: fixed !important;
+  z-index: 1001 !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: auto !important;
+  width: min(420px, 100vw) !important;
+  height: 100dvh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: var(--paper);
+  transform: translateX(105%);
+  overflow: hidden;
+}
+
+.cart-drawer.open {
+  transform: translateX(0) !important;
+}
+
+.cart-items {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.cart-bottom {
+  flex-shrink: 0;
+}
+
