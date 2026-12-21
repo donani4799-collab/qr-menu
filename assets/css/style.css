@@ -26,60 +26,15 @@ main{max-width:1240px;margin:auto;padding:0 5vw}.hero{min-height:440px;display:g
 @media(max-width:600px){.announcement{font-size:8px}.site-header{height:67px;padding:0 19px}.brand-mark{width:34px;height:34px;font-size:22px}.brand-copy strong{font-size:15px}.brand-copy small{font-size:7px}.icon-button{width:39px;height:39px}main{padding:0 19px}.hero{grid-template-columns:1fr;gap:27px;padding:43px 0 46px;min-height:0}.hero h1{font-size:55px}.hero-description{font-size:12px;margin:16px 0 19px}.hero-art{height:230px;margin-left:15px}.hero-image{right:18px}.hero-stamp{width:75px;height:75px;right:0}.hero-stamp span{font-size:6px}.section-heading{align-items:start;gap:10px;flex-direction:column;margin-bottom:22px}.section-heading h2{font-size:34px}.menu-note{font-size:12px}.menu-section{padding:42px 0 58px}.menu-tools{align-items:stretch;flex-direction:column;gap:12px}.search-box{max-width:none}.diet-filters{align-self:flex-start}.category-nav{margin-right:-19px}.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.food-image-wrap{height:132px}.food-body{pad
 @media(max-width:360px){.menu-grid{grid-template-columns:1fr}.food-image-wrap{height:185px}.food-description{min-height:0}}
 
+
 /* =========================================================
-   COMPACT MOBILE MENU — FINAL OVERRIDES
-   Dish row: small image | dish name | price + add button
+   OLIVE CAFE — REPAIRED RESPONSIVE MENU + CART DRAWER
+   Complete overrides: compact mobile rows, stable desktop grid,
+   and a fixed off-canvas cart that never enters page flow.
    ========================================================= */
 
-body {
-  background: var(--paper);
+html, body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
 }
-
-.announcement,
-.hero,
-.footer-note,
-/* CART DRAWER POSITION REPAIR */
-
-.cart-backdrop {
-  position: fixed !important;
-  inset: 0 !important;
-  z-index: 1000 !important;
-  opacity: 0;
-  visibility: hidden;
-}
-
-.cart-backdrop.open {
-  opacity: 1;
-  visibility: visible;
-}
-
-.cart-drawer {
-  position: fixed !important;
-  z-index: 1001 !important;
-  top: 0 !important;
-  right: 0 !important;
-  bottom: 0 !important;
-  left: auto !important;
-  width: min(420px, 100vw) !important;
-  height: 100dvh !important;
-  display: flex !important;
-  flex-direction: column !important;
-  background: var(--paper);
-  transform: translateX(105%);
-  overflow: hidden;
-}
-
-.cart-drawer.open {
-  transform: translateX(0) !important;
-}
-
-.cart-items {
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow-y: auto;
-}
-
-.cart-bottom {
-  flex-shrink: 0;
-}
-
